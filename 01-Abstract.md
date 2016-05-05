@@ -1,7 +1,5 @@
 (16/04/29)  
 Planning and Ideas:
-
-> TodaysMeet-style website  
 Sprint backlog:
 1. Better-looking user interface
 2. Ability to search for your previously inserted tags
