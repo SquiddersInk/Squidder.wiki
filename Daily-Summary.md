@@ -1,8 +1,6 @@
 A Daily Summary of what was accomplished. 
-A Daily Summary of what was accomplished. 
 
-
-# May 2nd 2016: Scrum 1
+# May 3rd 2016: Scrum 1
 Before Scrum:
 We are just about to get started and are going to modify the code.
 
